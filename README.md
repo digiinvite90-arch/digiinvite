@@ -15,28 +15,33 @@ To check the phone layout: press F12 in the browser, then Ctrl+Shift+M.
 ## 2. Files
 | File | What it holds |
 |---|---|
-| index.html | Home page with demos and pricing |
-| templates.html | All live demos with filters |
-| demo.html | The invitation website demo (`demo.html?d=rose`) |
-| pricing.html, about.html, contact.html | Other pages |
-| js/data.js | Contacts, prices and the text of all demos |
-| js/main.js | Header, footer, demo list, pricing, enquiry form |
-| js/demo.js | Opening screen, countdown, events, falling flowers |
-| css/style.css, css/covers.css | Business website design |
-| css/themes.css | Colours of the five invitation designs |
+| index.html | Home: styles, popular designs, features, pricing, steps, questions |
+| templates.html | All 20 live demos with style filters and search |
+| demo.html | The invitation website demo (`demo.html?d=web`) |
+| features.html, pricing.html, how-it-works.html, faq.html | Detail pages |
+| order.html | Order form that opens WhatsApp or email with the details |
+| about.html, contact.html | About and contact pages |
+| js/data.js | Contacts, prices, comparison table, styles and all 20 demos |
+| js/main.js | Header, footer, demo list, search, pricing, forms |
+| js/demo.js | Opening screen, countdown, events, falling flowers and sparks |
+| css/style.css, css/covers.css, css/pages.css | Business website design |
+| css/themes.css | Colours, patterns and lettering of the 20 invitation designs |
 | css/demo.css | Layout of the invitation demos |
 
-Demos: `rose`, `nikah`, `blossom`, `midnight`, `marigold`.
+Demo ids: rose, marigold, kasavu, banarasi, nikah, moonlit, henna, blossom, olive, midnight, boho, minimal, web, armor, thunder, jade, night, cosmic, comic, neon.
 
 ## 3. Common changes
-- **Prices and package features:** edit `PLANS` in `js/data.js`. The "3 months online" line is in `index.html` and `pricing.html`.
-- **Demo names, dates, events, families:** edit `DEMOS` in `js/data.js`. Keep demo dates in the future so the countdown runs.
-- **Contacts:** edit `BUSINESS` in `js/data.js`, and also the links written in `contact.html`.
-- **Invitation colours:** edit `css/themes.css`.
+- **Prices and package features:** edit `PLANS` and `COMPARE` in `js/data.js`. The "3 months online" line is in `index.html`, `pricing.html`, `how-it-works.html` and `faq.html`.
+- **Demo names, dates, events, families:** edit `RAW` in `js/data.js`. Keep demo dates in the future so the countdown runs.
+- **Contacts:** edit `BUSINESS` in `js/data.js`, and also the links written in `contact.html` and `about.html`.
+- **Extras list:** edit the "Extras on request" section of `features.html`. Remove any extra you cannot deliver.
+- **A new design:** add an entry to `RAW` in `js/data.js` (copy one and change the `id`), add a `.theme-yourid` block in `css/themes.css`, and add its category to `CATS` if it is new. Update the "20" wording on the pages.
+
+Superhero and pop designs are original comic-style artwork. Do not add the names, logos or characters of real film or comic brands to a design or to the site: they are trademarks.
 
 ## Making a customer's invitation
 The demos show all sections and animation. They do not automatically limit features by package, and `demo.html` carries a DigiInvite order bar. For each customer, make a separate copy containing `demo.html`, `js/data.js`, `js/demo.js`, `css/demo.css` and `css/themes.css`. Then:
-1. In `js/data.js`, set the customer's names, date, events and families, and keep only their entry in `DEMOS`.
+1. In `js/data.js`, set the customer's names, date, events and families, and keep only their entry in `RAW`.
 2. Set `BUSINESS.whatsapp` to the family's number, so RSVPs reach them (not you).
 3. In `js/demo.js`, remove "(Demo RSVP)", delete the line that fills `.demobar`, and change the "View map" link to the exact venue's Google Maps link.
 4. Remove the `<nav class="demobar">` line in `demo.html`, change its title and description, and rename it `index.html`.
@@ -85,4 +90,6 @@ GitHub Pages has usage limits and is not meant to run as an online shop or payme
 - Check that the About text and ordering steps match how you work.
 - Your phone numbers will be visible to everyone.
 - The site takes no payments and has no RSVP dashboard. RSVPs are WhatsApp messages.
+- Check the fonts on a real phone. They load from Google Fonts, so they need an internet connection.
+- The Features page lists extras (photos, music, another language, QR code, guest names) as available on request. They are not in the demos.
 - Demo map buttons open the city only, because the venues are made up.

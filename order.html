@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order | DigiInvite</title>
+  <meta name="description" content="Send your wedding details to DigiInvite to order an invitation website.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230f3d3e'/><text x='16' y='23' text-anchor='middle' font-size='20' font-family='serif' fill='%23e2bd6b'>D</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Marcellus&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/covers.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+<section class="title"><div class="wrap"><h1>Order your invitation</h1><p>Fill in what you know. It opens WhatsApp with your message ready, and you press send.</p></div></section>
+<section class="section"><div class="wrap">
+  <form id="order" class="orderform">
+    <fieldset><legend>Your choice</legend>
+      <label>Design<select name="design" data-designs></select></label>
+      <label>Package<select name="plan" data-plan-select></select></label>
+    </fieldset>
+    <fieldset><legend>The couple</legend>
+      <div class="two"><label>Bride's name<input name="bride" required maxlength="40"></label><label>Groom's name<input name="groom" required maxlength="40"></label></div>
+      <div class="two"><label>Bride's family<input name="bfam" maxlength="80" placeholder="Parents' names and town"></label><label>Groom's family<input name="gfam" maxlength="80" placeholder="Parents' names and town"></label></div>
+    </fieldset>
+    <fieldset><legend>The celebration</legend>
+      <label>Main wedding date<input type="date" name="date"></label>
+      <label>Events<textarea name="events" rows="5" placeholder="One per line: Muhurtham, 14 Feb 10:30 AM, venue name, Google Maps link"></textarea></label>
+      <label>WhatsApp number for RSVPs<input name="rsvp" inputmode="tel" maxlength="20"></label>
+      <label>Language<input name="lang" maxlength="40" placeholder="English"></label>
+      <label>Anything else<textarea name="notes" rows="3" placeholder="Colours, ideas, photos or music you want"></textarea></label>
+    </fieldset>
+    <fieldset><legend>About you</legend>
+      <label>Your name<input name="name" required maxlength="40"></label>
+    </fieldset>
+    <div class="actions"><button class="btn gold" value="wa">Send on WhatsApp</button><button class="btn dark" value="mail">Send by email</button></div>
+    <p class="note">This opens WhatsApp or your email app with the message filled in. Press send there to finish. We confirm the price and delivery time before we start.</p>
+  </form>
+</div></section>
+
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

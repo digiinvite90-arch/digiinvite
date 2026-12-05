@@ -4,24 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Live demos | DigiInvite</title>
-  <meta name="description" content="View five live wedding invitation website demos.">
+  <meta name="description" content="Browse 20 live wedding invitation website demos in six styles and search by name.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230f3d3e'/><text x='16' y='23' text-anchor='middle' font-size='20' font-family='serif' fill='%23e2bd6b'>D</text></svg>">
-  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Great+Vibes&family=Marcellus&family=Mulish:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Marcellus&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/covers.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
   <header id="site-header"></header>
   <main>
 <section class="title"><div class="wrap"><h1>Live demos</h1><p>Open a design to see it as your guests would. All names and venues are made up.</p></div></section>
 <section class="section"><div class="wrap">
-  <div class="filters" data-filters></div>
+  <div class="finder">
+    <div class="filters" data-filters></div>
+    <label>Search designs<input id="find" type="search" placeholder="Try neon, temple or nikah"></label>
+  </div>
+  <p id="result" aria-live="polite"></p>
   <div class="grid" data-gallery></div>
+  <p class="note center more">Superhero and pop designs are our own comic-style artwork. They are not connected to any film or comic brand.</p>
 </div></section>
 <section class="band"><div class="wrap center">
-  <h2>Tell us about your wedding</h2>
-  <p>Send us the names, date and venue. We will talk through the design with you.</p>
-  <a class="btn gold" data-wa="Hi DigiInvite, I would like a wedding invitation." href="contact.html">Chat on WhatsApp</a>
+  <h2>Ready to order your invitation?</h2>
+  <p>Pick a design and send us your details. We will confirm the price and delivery time on WhatsApp before we start.</p>
+  <div class="actions" style="justify-content:center"><a class="btn gold" href="order.html">Order now</a><a class="btn ghost" data-wa="Hi DigiInvite, I have a question about a wedding invitation website." href="contact.html">Ask a question</a></div>
 </div></section>
   </main>
   <footer id="site-footer"></footer>
